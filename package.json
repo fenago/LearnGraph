@@ -22,7 +22,7 @@
     "zpd"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "@hookform/resolvers": "^3.3.2",
     "@radix-ui/react-slot": "^1.2.4",
